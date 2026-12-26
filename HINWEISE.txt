@@ -1,0 +1,12 @@
+Zorn - Addon-Paket für World of Warcraft Forever
+Autor: BlackScorpion20. Kostenlos, ohne Gewähr. Kein Produkt von Blizzard Entertainment.
+
+Benötigt: QuestieDB (eigenes Addon, bitte getrennt installieren). Zorn-Quests, Zorn-HUD und die Fundorte in Zorn-Gear und
+Zorn-Craft lesen es im Spiel. Die Datenbank selbst ist hier nicht enthalten; nur einzelne Angaben (Orte von Buchhändlern und
+Reisepunkten, Quests der Spezialisierungen) wurden damit nachgeschlagen.
+
+Quellen
+- Werte von Gegenständen, Rezepten, Flugwegen und Karten: Datentabellen des Spiels.
+- Zorn-Gear, Gewichtung der Werte: Quellen in Zorn-Gear/WeightsData.lua.
+- Zorn-Talents, Lehrerdaten: WhatsTraining (MIT-Lizenz, Text in Zorn-Talents/WhatsTraining-LICENSE.txt).
+- Zorn-Talents, Skillungen: Die Quelle steht im Addon bei jeder Skillung (Wowhead, Icy Veins, topbuilds.gg).
